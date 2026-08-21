@@ -1,0 +1,57 @@
+# Data — fetched with download_data.py, never committed
+data/
+**/train.csv
+**/*-ubyte
+**/*-ubyte.gz
+**/cifar-10-batches-py/
+**/cifar-100-python/
+**/cifar-10-python.tar.gz
+**/cifar-100-python.tar.gz
+**/img_align_celeba*
+**/celeba/
+**/archive.zip
+**/Datasets/
+**/movie-corpus*
+**/fra.txt
+**/eng-fra.txt
+
+# Training outputs
+results/
+runs/
+**/events.out.tfevents.*
+*.onnx
+*.pkl
+
+# Weights — only the four demo checkpoints in checkpoints/ are tracked (Git LFS)
+*.pth
+*.pt
+*.tar
+!checkpoints/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Working notes, not for the public repo
+REVIEW.md

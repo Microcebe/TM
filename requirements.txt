@@ -1,0 +1,13 @@
+# Versions from the environment the thesis models were trained in
+# (Python 3.11, CUDA 12.1 build of PyTorch). CPU-only builds of the same
+# versions work for inference and for the MNIST scripts.
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+pandas==2.0.3
+matplotlib==3.7.2
+tensorboard==2.19.0
+pillow==10.0.1
+
+# Only needed by the drawing-pad demo at the end of src/mlp/mnist_numpy.py (Windows)
+pywin32; sys_platform == "win32"

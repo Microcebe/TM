@@ -313,8 +313,8 @@ def plot():
         fake_img = netG(single_noise).detach().cpu()
 
 # Convert tensor to numpy image
-    img = fake_img.squeeze(0)  # remove batch dimension: (1, C, H, W) → (C, H, W)
-    img = np.transpose(img, (1, 2, 0))  # (C, H, W) → (H, W, C)
+    img = fake_img.squeeze(0)  # remove batch dimension: (1, C, H, W) -> (C, H, W)
+    img = np.transpose(img, (1, 2, 0))  # (C, H, W) -> (H, W, C)
     img = (img - img.min()) / (img.max() - img.min())  # normalize to [0,1] for display
 
 # Plot

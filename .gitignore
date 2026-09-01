@@ -1,4 +1,4 @@
-# Data — fetched with download_data.py, never committed
+# Data - fetched with download_data.py, never committed
 data/
 **/train.csv
 **/*-ubyte
@@ -22,7 +22,7 @@ runs/
 *.onnx
 *.pkl
 
-# Weights — only the four demo checkpoints in checkpoints/ are tracked (Git LFS)
+# Weights - only the four demo checkpoints in checkpoints/ are tracked (Git LFS)
 *.pth
 *.pt
 *.tar

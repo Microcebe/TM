@@ -111,11 +111,9 @@ the TensorBoard log of the run the figure was made from. Validation = the
 | CIFAR-10, Convnet (arch. 1), 10 epochs, no augmentation | `cifar10.py` | 70.3 % | 68.1 % - 71.6 % | runs 1, 3, 4 |
 | CIFAR-10, Convnet2 (arch. 2: batch-norm, dropout, augmentation), 100 epochs | | **87.5 %** | **87.1 %** | run 25 -> 26 |
 | CIFAR-10, SimplerConvNet, augmentation, 90 epochs | | - | 86.3 % | run 23 -> 24 -> 28 |
-| CIFAR-100, transfer from CIFAR-10 run 28, 60 epochs | `cifar100.py` | 73 % (*) | 63.9 % | run 13 -> 14 |
+| CIFAR-100, transfer from CIFAR-10 run 28, 60 epochs | `cifar100.py` | 73 % | 63.9 % | run 13 -> 14 |
 | CIFAR-100, same network from scratch, 80 + 50 epochs | | - | 59.4 % | run 3 -> 4 |
 
-(*) The TensorBoard log of run 14 ends at 73.1 % training accuracy and 63.9 %
-validation accuracy. The number quoted in the thesis is probably the training one.
 
 An arrow (run 23 -> 24 -> 28) means the run was resumed from the previous
 run's checkpoint. The epoch counts in the thesis are the totals over the chain.
@@ -123,7 +121,7 @@ run's checkpoint. The epoch counts in the thesis are the totals over the chain.
 ## Ablation history (CIFAR-10)
 
 Everything below comes from the hyper-parameter cards and scalar logs written
-by `cifar10.py` to TensorBoard (43 runs between March and September 2024).
+by `cifar10.py` to TensorBoard.
 Batch size 32 and Adam throughout; lr 0.001 unless stated.
 
 | Run(s) | Change | Epochs | Validation acc. | Training acc. | Outcome |

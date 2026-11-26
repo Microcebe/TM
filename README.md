@@ -171,9 +171,9 @@ Data augmentation as applied to the CIFAR-10 training set:
 
 ### GAN samples
 
-| MNIST DCGAN, epoch 1 to epoch 20 (run 5) | CelebA DCGAN, epoch 1 to epoch 9 (run 8) |
+| MNIST DCGAN, epoch 1 to epoch 15 (run 5) | CelebA DCGAN, epoch 1 to epoch 9 (run 8) |
 |---|---|
-| ![](figures/gan/mnist_run5_epoch0.png) ![](figures/gan/mnist_run5_epoch19.png) | ![](figures/gan/celeba_run8_epoch1.png) ![](figures/gan/celeba_run8_epoch9.png) |
+| ![](figures/gan/mnist_run5_epoch0.png) ![](figures/gan/mnist_run5_epoch_15.png) | ![](figures/gan/celeba_run8_epoch1.png) ![](figures/gan/celeba_run8_epoch9.png) |
 
 Architecture diagrams (LeNet style, as in the thesis): `figures/architectures/`.
 
